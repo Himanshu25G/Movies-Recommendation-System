@@ -1,0 +1,352 @@
+[
+  {
+    "title": "Interstellar",
+    "description": "A group of astronauts travel through a wormhole searching for a new home for humanity.",
+    "year": 2014,
+    "industry": "Hollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg"
+  },
+  {
+    "title": "Gravity",
+    "description": "An astronaut stranded in space struggles to survive and return safely to Earth.",
+    "year": 2013,
+    "industry": "Hollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/2gPjLWIyrWlAn2DgKMOKTBnZYyO.jpg"
+  },
+  {
+    "title": "The Martian",
+    "description": "An astronaut stranded on Mars uses science and ingenuity to survive until rescue.",
+    "year": 2015,
+    "industry": "Hollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/AjbENYG3b8lhYSkdrWwlhVLRPKR.jpg"
+  },
+  {
+    "title": "Titanic",
+    "description": "Two passengers from different social classes fall in love aboard a doomed ocean liner.",
+    "year": 1997,
+    "industry": "Hollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg"
+  },
+  {
+    "title": "John Wick",
+    "description": "A retired assassin returns to the criminal underworld seeking revenge after a personal loss.",
+    "year": 2014,
+    "industry": "Hollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/5vHssUeVe25bMrof1HyaPyWgaP.jpg"
+  },
+  {
+    "title": "The Dark Knight",
+    "description": "A masked vigilante battles a criminal mastermind who spreads chaos throughout Gotham City.",
+    "year": 2008,
+    "industry": "Hollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg"
+  },
+  {
+    "title": "Shutter Island",
+    "description": "A detective investigates the disappearance of a patient from an isolated psychiatric hospital and begins questioning reality.",
+    "year": 2010,
+    "industry": "Hollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/4GDy0PHYX3VRXUtwK5ysFbg3kEx.jpg"
+  },
+  {
+    "title": "Finding Nemo",
+    "description": "A cautious father crosses the ocean searching for his missing son.",
+    "year": 2003,
+    "industry": "Hollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/5lc6nQc0VhWFYFbNv016xze8Jvy.jpg"
+  },
+  {
+    "title": "The Pursuit of Happyness",
+    "description": "A struggling father faces poverty and homelessness while trying to build a better future for himself and his young son.",
+    "year": 2006,
+    "industry": "Hollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/lBYOKAMcxIvuk9s9hMuecB9dPBV.jpg"
+  },
+  {
+    "title": "Toy Story",
+    "description": "A group of toys come alive and struggle with friendship, jealousy, identity and being replaced.",
+    "year": 1995,
+    "industry": "Hollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg"
+  },
+  {
+    "title": "Inception",
+    "description": "A skilled thief enters people's dreams to steal secrets and is given a mission to plant an idea inside a target's mind.",
+    "year": 2010,
+    "industry": "Hollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/oYuLEt3zVCKq57qu2F8dT7NIa6f.jpg"
+  },
+  {
+    "title": "The Shawshank Redemption",
+    "description": "A wrongly convicted banker forms a lasting friendship and searches for hope while serving a long prison sentence.",
+    "year": 1994,
+    "industry": "Hollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/9O7gLzmreU0nGkIB6K3BsJbzvNv.jpg"
+  },
+  {
+    "title": "Forrest Gump",
+    "description": "A kind-hearted man experiences decades of American history while remaining devoted to the woman he has loved since childhood.",
+    "year": 1994,
+    "industry": "Hollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/arw2vcBveWOVZr6pxd9XTd1TdQa.jpg"
+  },
+  {
+    "title": "The Matrix",
+    "description": "A hacker discovers that reality is a simulated world and joins a rebellion against the machines controlling humanity.",
+    "year": 1999,
+    "industry": "Hollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/hEpWvX6Bp79eLxY1kX5ZZJcme5U.jpg"
+  },
+  {
+    "title": "Gladiator",
+    "description": "A betrayed Roman general becomes a gladiator and fights his way toward revenge against the emperor who destroyed his family.",
+    "year": 2000,
+    "industry": "Hollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/ty8TGRuvJLPUmAR1H1nRIsgwvim.jpg"
+  },
+  {
+    "title": "Avengers: Endgame",
+    "description": "The surviving heroes reunite for a final mission to reverse a devastating loss and restore the people who disappeared.",
+    "year": 2019,
+    "industry": "Hollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/ulzhLuWrPK07P1YkdWQLZnQh1JL.jpg"
+  },
+  {
+    "title": "Jurassic Park",
+    "description": "Scientists and visitors become trapped in a dinosaur theme park after its security systems fail.",
+    "year": 1993,
+    "industry": "Hollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/oU7Oq2kFAAlGqbU4VoAE36g4hoI.jpg"
+  },
+  {
+    "title": "The Godfather",
+    "description": "The reluctant son of a powerful crime family is drawn into the family's violent world and gradually takes control.",
+    "year": 1972,
+    "industry": "Hollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg"
+  },
+  {
+    "title": "Fight Club",
+    "description": "A disillusioned office worker and a charismatic stranger create an underground fight club that grows into something dangerous.",
+    "year": 1999,
+    "industry": "Hollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/pB8BM7pdSp6B6Ih7QZ4DrQ3PmJK.jpg"
+  },
+  {
+    "title": "La La Land",
+    "description": "An aspiring actress and a jazz musician fall in love while pursuing ambitious creative careers in Los Angeles.",
+    "year": 2016,
+    "industry": "Hollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/uDO8zWDhfWwoFdKS4fzkUJt0Rf0.jpg"
+  },
+  {
+    "title": "Oppenheimer",
+    "description": "A brilliant physicist leads the secret wartime project to build the atomic bomb while wrestling with moral consequences and political fallout.",
+    "year": 2023,
+    "industry": "Hollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg"
+  },
+  {
+    "title": "Dune",
+    "description": "A noble young heir travels to a treacherous desert planet to protect a vital resource while facing betrayal and destiny.",
+    "year": 2021,
+    "industry": "Hollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/lj3l8oYYYzhrUJMgX2723pogzF9.jpg"
+  },
+  {
+    "title": "Whiplash",
+    "description": "An ambitious young jazz drummer endures relentless psychological pressure from an abusive music instructor in pursuit of perfection.",
+    "year": 2014,
+    "industry": "Hollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/7fn624j5lj3xTme2SgiLCeuedmO.jpg"
+  },
+  {
+    "title": "Arrival",
+    "description": "A linguist races to decode an alien language after mysterious spacecraft arrive on Earth, altering how she experiences time and grief.",
+    "year": 2016,
+    "industry": "Hollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/xBl5AGw7HXZcv1nNXPlzGgO4Cfo.jpg"
+  },
+  {
+    "title": "Spider-Man: Into the Spider-Verse",
+    "description": "A teenager gains spider-like powers and teams up with alternate-dimension heroes to stop a threat to every reality.",
+    "year": 2018,
+    "industry": "Hollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/jk0MWRYsBopeb10D2aAJewRYWyk.jpg"
+  },
+  {
+    "title": "The Truman Show",
+    "description": "An ordinary man begins noticing strange clues that his entire life is secretly a scripted reality television show.",
+    "year": 1998,
+    "industry": "Hollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/vuza0WqY239yBXOadKlGwJsZJFE.jpg"
+  },
+  {
+    "title": "Coco",
+    "description": "A young boy dreaming of becoming a musician journeys into the colorful Land of the Dead to uncover his family's hidden history.",
+    "year": 2017,
+    "industry": "Hollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/pnPvhN2gf1DkHKb0cQyhkDhjQcs.jpg"
+  },
+  {
+    "title": "Mad Max: Fury Road",
+    "description": "In a barren wasteland, a lone drifter joins a rebellious warrior racing across the desert to rescue captives from a ruthless tyrant.",
+    "year": 2015,
+    "industry": "Hollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/8tZYtuWezp8JbcsvHYO0O46tFbo.jpg"
+  },
+  {
+    "title": "Parasite",
+    "description": "A struggling poor family schemes to infiltrate a wealthy household by posing as unrelated skilled workers, sparking dark class conflict.",
+    "year": 2019,
+    "industry": "International",
+    "poster": "https://image.tmdb.org/t/p/w500/o0lO84GI7qrG6XFvtsPOSV7CTNa.jpg"
+  },
+  {
+    "title": "Spirited Away",
+    "description": "A young girl trapped in a magical spirit world must work in a supernatural bathhouse to rescue her transformed parents.",
+    "year": 2001,
+    "industry": "International",
+    "poster": "https://image.tmdb.org/t/p/w500/jUo8cNmU400WtZiJss45HNXlQ2e.jpg"
+  },
+  {
+    "title": "3 Idiots",
+    "description": "Three engineering students navigate academic pressure, friendship and expectations while questioning a rigid education system.",
+    "year": 2009,
+    "industry": "Bollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/66A9MqXOyVFCssoloscw79z8Tew.jpg"
+  },
+  {
+    "title": "Dangal",
+    "description": "A former wrestler trains his daughters to become competitive wrestlers while challenging social expectations in rural India.",
+    "year": 2016,
+    "industry": "Bollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/cJRPOLEexI7qp2DKtFfCh7YaaUG.jpg"
+  },
+  {
+    "title": "Zindagi Na Milegi Dobara",
+    "description": "Three friends take a road trip across Spain that forces them to confront fear, relationships and how they want to live.",
+    "year": 2011,
+    "industry": "Bollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/hKO9O715wYxjkQSEv47giCYcyO8.jpg"
+  },
+  {
+    "title": "Taare Zameen Par",
+    "description": "A misunderstood child struggling with dyslexia finds confidence after a compassionate teacher recognizes his creativity.",
+    "year": 2007,
+    "industry": "Bollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/puHRt6Raovm5ujGCdwLWvRv4NHU.jpg"
+  },
+  {
+    "title": "Lagaan",
+    "description": "Villagers under colonial rule challenge British officers to a cricket match in hopes of escaping a crushing agricultural tax.",
+    "year": 2001,
+    "industry": "Bollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/yNX9lFRAFeNLNRIXdqZK9gYrYKa.jpg"
+  },
+  {
+    "title": "Dilwale Dulhania Le Jayenge",
+    "description": "Two young Indians living abroad fall in love, but family tradition and an arranged marriage stand between them.",
+    "year": 1995,
+    "industry": "Bollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/2CAL2433ZeIihfX1Hb2139CX0pW.jpg"
+  },
+  {
+    "title": "Gully Boy",
+    "description": "A young man from a poor Mumbai neighborhood uses hip-hop and street rap to pursue a life beyond poverty and social limitations.",
+    "year": 2019,
+    "industry": "Bollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/4RE7TD5TqEXbPKyUHcn7CSeMlrJ.jpg"
+  },
+  {
+    "title": "Queen",
+    "description": "After being abandoned before her wedding, a sheltered young woman travels alone on her planned honeymoon and discovers independence.",
+    "year": 2014,
+    "industry": "Bollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/vKLp0X2RQOuA31R3AdaYtDdKIPK.jpg"
+  },
+  {
+    "title": "Bajrangi Bhaijaan",
+    "description": "A kind-hearted Indian man crosses borders and overcomes political obstacles to reunite a lost mute Pakistani girl with her family.",
+    "year": 2015,
+    "industry": "Bollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/vhlliI7HZZlWfo5d6CiyfBAGLrW.jpg"
+  },
+  {
+    "title": "Andhadhun",
+    "description": "A pianist pretending to be blind becomes trapped in a dangerous web of murder, deception and unpredictable consequences.",
+    "year": 2018,
+    "industry": "Bollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/dy3K6hNvwE05siGgiLJcEiwgpdO.jpg"
+  },
+  {
+    "title": "12th Fail",
+    "description": "A determined young man from a poor rural background overcomes poverty and repeated exam failures to become an honest police officer.",
+    "year": 2023,
+    "industry": "Bollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/eebUPRI4Z5e1Z7Hev4JZAwMIFkX.jpg"
+  },
+  {
+    "title": "PK",
+    "description": "An innocent alien stranded on Earth questions blind religious dogma and human superstitions while searching for his stolen spaceship remote.",
+    "year": 2014,
+    "industry": "Bollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/gxfvtq5eYiClS2X7hxAAPBNrbWA.jpg"
+  },
+  {
+    "title": "Swades",
+    "description": "An Indian NASA scientist returns to his ancestral village and decides to stay and empower the community with electricity and progress.",
+    "year": 2004,
+    "industry": "Bollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/AmRfsOyEXpVhnaYXZMoDlZd9Siq.jpg"
+  },
+  {
+    "title": "Chak De! India",
+    "description": "A disgraced former hockey star coaches a fractured women's national team to overcome prejudice and win the world championship.",
+    "year": 2007,
+    "industry": "Bollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/mmFMgEsTRCAGAtwffGpuo3mJsxN.jpg"
+  },
+  {
+    "title": "Rang De Basanti",
+    "description": "Carefree college friends acting in a documentary about freedom fighters awaken politically and confront government corruption.",
+    "year": 2006,
+    "industry": "Bollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/fgRhyGbMAolDsQ65VRBRBtVQZNn.jpg"
+  },
+  {
+    "title": "Tumbbad",
+    "description": "A greedy man in a rain-soaked village risks a terrifying ancient curse to steal hidden gold guarded by a mythical monster.",
+    "year": 2018,
+    "industry": "Bollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/vzjZAKozbDplHWcQXbXo0APKxst.jpg"
+  },
+  {
+    "title": "Barfi!",
+    "description": "A cheerful deaf-mute man forms deep, unconventional bonds with a free-spirited woman and an autistic heiress.",
+    "year": 2012,
+    "industry": "Bollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/5cJIx2zKjDoUtPSliou23xsReb1.jpg"
+  },
+  {
+    "title": "Sholay",
+    "description": "A retired police officer hires two charismatic outlaws to capture a ruthless bandit terrorizing a remote village.",
+    "year": 1975,
+    "industry": "Bollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/ya9bwgqA4eNl5bQ9QqS0jcmRoBS.jpg"
+  },
+  {
+    "title": "Bhaag Milkha Bhaag",
+    "description": "Haunted by childhood trauma from Partition, an Indian runner trains relentlessly to become an Olympic track legend.",
+    "year": 2013,
+    "industry": "Bollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/eryhpwnyvEWnsDapQ9jwbam8itA.jpg"
+  },
+  {
+    "title": "Munna Bhai M.B.B.S.",
+    "description": "A kind-hearted Mumbai gangster enrolls in medical school to make his father proud and heals patients with warmth and empathy.",
+    "year": 2003,
+    "industry": "Bollywood",
+    "poster": "https://image.tmdb.org/t/p/w500/OjJ2eZFMr0InHxjYCQXwxDoo4v.jpg"
+  }
+]
